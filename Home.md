@@ -1,7 +1,3 @@
-## Team-Name: jangbagoony
-
-
-
 # Work-Rule
 
 
